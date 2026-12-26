@@ -2,7 +2,7 @@
 authors = [{name = "Arash Hatami", email = "hatamiarash7@gmail.com"}]
 dependencies = [
   "pygithub (>=2.2.0,<3.0.0)",
-  "python-slugify[unidecode] (>=9.0.0,<10.0.0)",
+  "python-slugify[unidecode] (>=10.0.1,<10.1.0)",
   "python-telegram-bot (>=22.8,<22.9.0)",
 ]
 description = "Update blog using Telegram messages"
